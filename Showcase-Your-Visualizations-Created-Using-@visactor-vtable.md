@@ -23,7 +23,7 @@ Don't be shy to addd you showcase in the following table:
 
 | Codesandbox demo | The name of author | Additional Info |
 | -- | -- | -- |
-|[list table](https://codesandbox.io/s/vtable-list-table-jw8yr8) |fangsmile | [blog]https://www.cnblogs.com/fangsmile/ |
+|[list table](https://codesandbox.io/s/vtable-list-table-jw8yr8) |fangsmile | [blog](https://www.cnblogs.com/fangsmile/)|
 
 
 
