@@ -1,4 +1,4 @@
-Are you using @visactor/vtable to create stunning visualizations? We want to see them! Share your work with the community by showcasing your visualizations in this document.
+Are you using @visactor/vtable to create a data analysis table? We want to see them! Share your work with the community by showcasing your visualizations in this document.
 
 ## How to Showcase Your Work
 To showcase your visualizations, follow these simple steps:
